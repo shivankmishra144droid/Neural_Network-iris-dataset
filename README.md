@@ -1,8 +1,5 @@
-# Neural_Network-iris-dataset
-The neural network is implemented from scratch using PyTorch by defining a custom model class and training it using forward pass and backpropagation
-
 # Iris Classification using PyTorch
-
+The neural network is implemented from scratch using PyTorch by defining a custom model class and training it using forward pass and backpropagation
 ## Overview
 This is a simple neural network built using PyTorch to classify iris flowers into three species based on their features like sepal length, sepal width, petal length, and petal width.
 
